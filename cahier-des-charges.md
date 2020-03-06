@@ -19,6 +19,7 @@ Le but est de créer un système de gestion de stock avec la possiblité de loue
 - Adaption pour le mobile pour faciliter l'utilisation de l'application sur site (pas forcément d'ordi à disposition)
 - Recherche par type d'outil (consommable ou non), ainsi que leur nom.
 - Recherche dans la liste des locations en fonction du secteur d'activité, de l'outil ou du nom le l'emprunteur ou de l'outil.
+- Fonctionnalité d'envoi de rappel en cas de retard.
 
 ## Arborescence "générale"
 ![](https://i.imgur.com/4H67N6V.png)
